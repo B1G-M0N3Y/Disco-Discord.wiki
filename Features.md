@@ -1,11 +1,12 @@
 
-## User Authentication
-*Create User
-*Remove a User 
+## USER AUTHENTICATION
+* Create User
+* Remove a User
+* Login/Log Out
 
 ## SERVERS
-*Update a Server
-*Delete A Server
+* Update a Server
+* Delete A Server
 
 ## CHANNELS
 
@@ -16,18 +17,18 @@
 
 ## CHANNEL-MESSAGES
 
-*Get all messages in Channel
-*Post new message to Channel
-*Delete message in Channel
-*Get all messages by chat id
+* Get all messages in Channel
+* Post new message to Channel
+* Delete message in Channel
+* Get all messages by chat id
 
 ## Private Chat
-*Get all chat participants
-*Read chat messages
-*Post new messages
-*Delete Message in chat
+* Get all chat participants
+* Read chat messages
+* Post new messages
+* Delete Message in chat
 
 ## BONUS
-*Voice/Video chat with WEB-RTC
-*Channel Roles
+* Voice/Video chat with WEB-RTC
+* Channel Roles
 
