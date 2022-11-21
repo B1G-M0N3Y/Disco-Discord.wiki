@@ -1,6 +1,6 @@
 # Pseudocode for the state of the Redux store:
 
-`state: {
+state: {
   servers: {
     userServers: {
       [serverId]: {
@@ -116,4 +116,4 @@
     }
   }
 }
-`
+
