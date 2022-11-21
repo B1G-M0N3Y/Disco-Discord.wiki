@@ -1,0 +1,119 @@
+# Pseudocode for the state of the Redux store:
+
+`state: {
+  servers: {
+    userServers: {
+      [serverId]: {
+        id, 
+        admin_id, 
+        image_url, 
+        name,
+        channels: [
+          [channelId]: {
+            id, 
+            name, 
+            server_id
+          }
+        ],
+        server_members: {
+          [memberId] : {
+            id, 
+            first_name, 
+            last_name, 
+            image_url, 
+            email, 
+            username
+          }
+        }
+      }
+    },
+    allServers: {}, 
+    currentServer: {
+      id, 
+        admin_id, 
+        image_url, 
+        name,
+        channels: [
+          [channelId]: {
+            id, 
+            name, 
+            server_id,
+            messages: [
+              [id] : {
+                id, 
+                user_id, 
+                body, 
+                created_at, 
+                updated_at
+              }
+            ]
+          }
+        ],
+        server_members: {
+          [memberId] : {
+            id, 
+            first_name, 
+            last_name, 
+            image_url, 
+            email, 
+            username
+          }
+        }
+    },
+  },
+  channels: {
+    channels: {
+      channels: {
+        [channelId]: {
+          id, 
+          name, 
+          server_id
+        }
+      }
+    }
+  },
+  channelMessages: {
+    messages: {
+      [id]: {
+        id, 
+        user_id, 
+        body, 
+        created_at, 
+        updated_at
+      }
+    }
+  }, 
+  chats: {
+    [id]: {
+      id, 
+      admin_id, 
+      chat_members, 
+      chat_messages, 
+      last_message_sent, 
+      name
+    }
+  }, 
+  users: {
+    allUsers: {
+      users: [
+        [id]: {
+          id, 
+          email, 
+          username, first_name, 
+          last_name, 
+          username
+        }
+      ]
+    }, 
+    serverUsers: {
+      [id]: {
+        id, 
+          email, 
+          username, first_name, 
+          last_name, 
+          username
+      }
+    }
+  }
+}
+`
